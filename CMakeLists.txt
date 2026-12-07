@@ -20,8 +20,16 @@ set(GLFW_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
 
 add_subdirectory(external/glfw)
 
+set_target_properties(glfw PROPERTIES
+    SYSTEM TRUE
+)
+
 # GLM
 add_subdirectory(external/glm)
+
+set_target_properties(glm PROPERTIES
+    SYSTEM TRUE
+)
 
 # GLAD
 add_library(glad STATIC
@@ -41,12 +49,11 @@ add_library(imgui STATIC
     ${IMGUI_DIR}/imgui_tables.cpp
     ${IMGUI_DIR}/imgui_widgets.cpp
 
-    # GLFW + OpenGL3 backends
     ${IMGUI_DIR}/backends/imgui_impl_glfw.cpp
     ${IMGUI_DIR}/backends/imgui_impl_opengl3.cpp
 )
 
-target_include_directories(imgui PUBLIC
+target_include_directories(imgui SYSTEM PUBLIC
     ${IMGUI_DIR}
     ${IMGUI_DIR}/backends
 )
@@ -84,6 +91,19 @@ set_target_properties(${PROJECT_NAME} PROPERTIES
 target_include_directories(${PROJECT_NAME} PRIVATE
     "${PROJECT_SOURCE_DIR}/src"
 )
+
+# Disable warnings for third-party source files
+if(MSVC)
+  set(THIRD_PARTY_WARNINGS /W0)
+else()
+  set(THIRD_PARTY_WARNINGS -w)
+endif()
+
+foreach(target glfw glad imgui)
+  target_compile_options(${target} PRIVATE
+        ${THIRD_PARTY_WARNINGS}
+    )
+endforeach()
 
 # Compiler warnings
 if(MSVC)

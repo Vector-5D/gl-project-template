@@ -4,6 +4,8 @@ Checks: >
   -*,
   readability-identifier-naming
 WarningsAsErrors: ''
+HeaderFilterRegex: '^(?!.*external/).*'
+SystemHeaders: false
 CheckOptions:
   # Namespaces
   - key: readability-identifier-naming.NamespaceCase
