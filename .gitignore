@@ -1,0 +1,381 @@
+# ==============================================================================
+# C++ Project generic maximum-coverage .gitignore
+# Covers: C/C++ build artifacts, CMake, Ninja, Meson, Bazel, Make, Autotools,
+#         vcpkg, Conan, CPM, Sanitizers/Coverage/Profiling, clangd/compile_commands,
+#         IDEs/Editors (VS Code, CLion, Visual Studio, Xcode, Vim/Neovim, Emacs),
+#         and OS junk (Linux, macOS, Windows).
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 0. Project Specific
+# ------------------------------------------------------------------------------
+external/glad/
+src/wrap
+
+# ------------------------------------------------------------------------------
+# 1. Build Directories
+# ------------------------------------------------------------------------------
+build/
+builds/
+build-*/
+cmake-build-*/
+out/
+bin/
+lib/
+libs/
+obj/
+objs/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+x64/
+x86/
+Win32/
+ARM/
+ARM64/
+.build/
+_build/
+
+# ------------------------------------------------------------------------------
+# 2. Compiled Object Files, Archives, Libraries & Executables
+# ------------------------------------------------------------------------------
+*.o
+*.obj
+*.lo
+*.slo
+*.ko
+*.a
+*.la
+*.lai
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.elf
+*.bin
+*.hex
+*.srec
+*.map
+*.sym
+
+# Precompiled Headers & Modules (C++20/23 BMI / PCM)
+*.gch
+*.pch
+*.pcm
+*.ifc
+*.bmi
+gcm.cache/
+
+# Debug Symbols & Crash Dumps
+*.dSYM/
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.su
+*.dmp
+*.mdmp
+*.hdmp
+core
+core.*
+vgcore.*
+
+# ------------------------------------------------------------------------------
+# 3. Compiler & Dependency Caches / Artifacts
+# ------------------------------------------------------------------------------
+*.d
+*.dep
+*.i
+*.ii
+*.s
+*.asm
+*.bc
+*.ll
+*.gcno
+*.gcda
+*.gcov
+*.profraw
+*.profdata
+*.prof
+gmon.out
+callgrind.out.*
+cachegrind.out.*
+massif.out.*
+perf.data
+perf.data.old
+
+# Sanitizers & Static Analysis
+*.asan
+*.tsan
+*.ubsan
+*.msan
+*.lsan
+*.plist
+scan-build-*/
+clang-tidy-fixes.yaml
+.clang-tidy-fixes.yaml
+
+# ccache / sccache / distcc
+.ccache/
+.sccache/
+
+# ------------------------------------------------------------------------------
+# 4. CMake
+# ------------------------------------------------------------------------------
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+install_manifest_*.txt
+CTestTestfile.cmake
+Testing/
+CPackConfig.cmake
+CPackSourceConfig.cmake
+_CPack_Packages/
+CMakeUserPresets.json
+.cmake/
+Makefile
+
+# ------------------------------------------------------------------------------
+# 5. Ninja, Meson, Bazel, Buck2, Premake, Xmake & Autotools
+# ------------------------------------------------------------------------------
+# Ninja
+.ninja_deps
+.ninja_log
+build.ninja
+rules.ninja
+
+# Meson
+meson-info/
+meson-logs/
+meson-private/
+
+# Bazel
+bazel-*
+.bazelbsp/
+
+# Buck2
+buck-out/
+
+# Xmake
+.xmake/
+
+# Autotools / Make
+.deps/
+.libs/
+autom4te.cache/
+aclocal.m4
+compile
+config.cache
+config.guess
+config.h
+config.h.in
+config.log
+config.status
+config.sub
+configure
+depcomp
+install-sh
+libtool
+ltmain.sh
+missing
+stamp-h1
+*.in
+
+# ------------------------------------------------------------------------------
+# 6. C++ Package Managers (vcpkg, Conan, CPM, FetchContent, Hunter)
+# ------------------------------------------------------------------------------
+# vcpkg
+vcpkg_installed/
+.vcpkg/
+
+# Conan
+conanbuildinfo.*
+conaninfo.txt
+conan.lock
+graph_info.json
+CMakeToolchain.cmake
+conan_toolchain.cmake
+conandeps.cmake
+conanbuild.sh
+conanbuild.bat
+conanrun.sh
+conanrun.bat
+deactivate_conanbuild.*
+deactivate_conanrun.*
+.conan/
+.conan2/
+
+# CPM / CMake FetchContent
+_deps/
+cpm-package-lock.cmake
+.cpmcache/
+
+# ------------------------------------------------------------------------------
+# 7. Language Servers, Indexing & Tooling (clangd, ccls, ctags, Doxygen)
+# ------------------------------------------------------------------------------
+compile_commands.json
+compile_flags.txt
+.cache/
+.clangd/
+.ccls-cache/
+.cquery_cached_index/
+tags
+TAGS
+cscope.out
+cscope.in.out
+cscope.po.out
+cscope.files
+GPATH
+GRTAGS
+GTAGS
+
+# Doxygen / Docs output
+docs/html/
+docs/latex/
+docs/xml/
+docs/man/
+doxygen_sqlite3.db
+*.chm
+
+# Coverage Reports
+coverage/
+coverage.info
+coverage.xml
+lcov.info
+*.lcov
+htmlcov/
+
+# ------------------------------------------------------------------------------
+# 8. IDEs & Text Editors
+# ------------------------------------------------------------------------------
+# Visual Studio Code (keep shared settings if desired, ignore personal/generated)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.vscode/*.log
+*.code-workspace
+
+# JetBrains CLion / ReSharper C++
+.idea/
+*.iml
+*.ipr
+*.iws
+_ReSharper.*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.VC.VC.opendb
+*.ipch/
+*.tlog/
+*.lastbuildstate
+*.unsuccessfulbuild
+UpgradeLog*.XML
+UpgradeLog*.htm
+Backup*/
+
+# Xcode
+xcuserdata/
+*.xcworkspace/
+!default.xcworkspace
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# Vim / Neovim
+*.swp
+*.swo
+*.swn
+*~
+Session.vim
+.netrwhist
+.nvimlog
+
+# Emacs
+\#*\#
+.\#*
+*.elc
+auto-save-list/
+.dir-locals.el
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Eclipse CDT
+.project
+.cproject
+.settings/
+
+# ------------------------------------------------------------------------------
+# 9. Operating Systems & Misc
+# ------------------------------------------------------------------------------
+# Linux / XDG
+*~
+.directory
+.Trash-*
+.nfs*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Secrets, Environment & Local Overrides
+.env
+.env.*
+!.env.example
+*.local
+*.bak
+*.tmp
+*.temp
+*.log
