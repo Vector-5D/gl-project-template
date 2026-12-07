@@ -7,7 +7,7 @@ or exit 1
 # Generate C++ wrappers
 python external/gl-cpp-wrap/gen_wrappers.py \
     --glad external/glad/include/glad/gl.h \
-    --glfw \
+    --glfw external/glfw/include/GLFW/glfw3.h \
     --ft \
     --out-dir src/wrap \
     --include-prefix wrap

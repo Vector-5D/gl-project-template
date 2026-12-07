@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 // attributes.h - Macro definitions for common attributes.
 
-#ifndef LEARN_OPENGL_ATTRIBUTES_H
-#define LEARN_OPENGL_ATTRIBUTES_H
+#ifndef LANG_ATTRIBUTES_H
+#define LANG_ATTRIBUTES_H
 
 #define ND [[nodiscard]]
 #define MU [[maybe_unused]]

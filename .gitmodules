@@ -1,3 +1,12 @@
 [submodule "external/gl-cpp-wrap"]
 	path = external/gl-cpp-wrap
 	url = https://github.com/Vector-5D/gl-cpp-wrap.git
+[submodule "external/imgui"]
+	path = external/imgui
+	url = https://github.com/ocornut/imgui.git
+[submodule "external/glfw"]
+	path = external/glfw
+	url = https://github.com/glfw/glfw.git
+[submodule "external/glm"]
+	path = external/glm
+	url = https://github.com/g-truc/glm.git

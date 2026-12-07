@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// blue.frag - Very simple fragment shader. Always outputs the color blue.
+
 #version 330 core
 out vec4 fragment_color;
 

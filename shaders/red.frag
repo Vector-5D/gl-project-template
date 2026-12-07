@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// red.frag - Very simple fragment shader. Always outputs the color red.
+
 #version 330 core
 out vec4 fragment_color;
 
